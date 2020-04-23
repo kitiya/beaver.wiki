@@ -1,0 +1,1 @@
+* [Timezone Issue](https://stackoverflow.com/questions/26515700/mysql-jdbc-driver-5-1-33-time-zone-issue)
